@@ -26,7 +26,7 @@ A simple and interactive Background Changer web application built using **React,
 ## 📂 Project Structure
 
 ```text
-background-changer/
+05_BgChanger-project/
 ├── public/
 ├── screenshots/
 │    └── BgChanger.png
@@ -35,7 +35,10 @@ background-changer/
 │   ├── App.css
 │   ├── main.jsx
 │   └── index.css
+├── .gitignore
+├── .oxlintrc.json
 ├── index.html
+├── package-lock.json
 ├── package.json
 ├── vite.config.js
 └── README.md
