@@ -33,7 +33,7 @@
 ## 📂 Project Structure
 
 ```text
-background-changer/
+06_password-Generator/
 ├── public/
 ├── screenshots/
 │    └── passwordGenerator.png
@@ -42,7 +42,10 @@ background-changer/
 │   ├── App.css
 │   ├── main.jsx
 │   └── index.css
+├── .gitignore
+├── .oxlintrc.json
 ├── index.html
+├── package-lock.json
 ├── package.json
 ├── vite.config.js
 └── README.md
